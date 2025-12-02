@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+pydantic
+python-jose
+passlib[bcrypt]
+alembic
+psycopg2-binary
+bcrypt==3.2.0
+asyncpg
+python-multipart
